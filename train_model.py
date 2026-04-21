@@ -25,5 +25,5 @@ model.compile(optimizer='adam',
 model.fit(x_train, y_train, epochs=5, batch_size=64, validation_split=0.1)
 
 # 4. Save
-model.save('project/mnist_model.h5')
-print("Model saved to project/mnist_model.h5")
+model.save('mnist_model.h5')
+print("Model saved to mnist_model.h5")

@@ -38,13 +38,3 @@ This is the "Dashboard" you see on your desktop.
     *   It tells the Translator (`utils.py`) to shrink your drawing.
     *   It asks the "Brain" to guess the number.
     *   It commands the Detective (`explainable_logic.py`) to generate and pop-up the colorful Heatmap.
-
----
-
-## 3. How to Explain it to your Professor
-If asked, here is the simple but technically impressive pitch for your project:
-
-> "I built an **Explainable Neural Network**. While most students just build models that predict digits, I added a **Grad-CAM** component that visualizes the internal decision-making process. To ensure strict compatibility with the latest Keras 3 graph limitations, I engineered a solution that cleanly splits the model into a feature extractor and a classifier, manually hooking the `GradientTape` to compute exactly what features the network prioritized. This proves the model is learning generalized features, like the loops of an 8, rather than just memorizing arbitrary pixels."
-
----
-*Created for your course project. You are now ready to present!*

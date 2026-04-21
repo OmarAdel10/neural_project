@@ -2,15 +2,15 @@ import tkinter as tk
 from PIL import Image, ImageDraw, ImageOps
 import tensorflow as tf
 import numpy as np
-import project.utils as utils
-import project.explainable_logic as explainer
+import utils as utils
+import explainable_logic as explainer
 import matplotlib.pyplot as plt
 
 class MNISTApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Explainable Digit Recognizer")
-        self.model = tf.keras.models.load_model('project/mnist_model.h5')
+        self.model = tf.keras.models.load_model('mnist_model.h5')
         # Dummy prediction to initialize the model graph in Keras 3
         self.model.predict(np.zeros((1, 28, 28, 1)))
         
